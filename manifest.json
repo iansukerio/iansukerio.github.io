@@ -1,7 +1,7 @@
 {
-  "name": "NSDoremi",
-  "short_name": "NSDoremi",
-  "description": "Sistem kedai NSDoremi - PO, resit, jualan, gaji",
+  "name": "Nasi Lemak DoReMi",
+  "short_name": "Nasi Lemak DoReMi",
+  "description": "Sistem kedai Nasi Lemak DoReMi - PO, resit, jualan, gaji",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
